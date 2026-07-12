@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #CCB29B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#container{
+    background-color: #f9f5f3;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(110, 95, 80, 0.30);
+}
+
+#products_list{
+    margin-bottom: 20px;
+}
+
+#cartItemsList{
+    margin-bottom: 30px;
+}
+
+h2{
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.items{
+    width: 450px;
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(110, 95, 80, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#products_list button{
+    padding: 10px;
+    color: white;
+    border-radius: 8px;
+    background-color: rgb(0, 183, 255);
+    border: none;
+    cursor: pointer;
+}
+
+#products_list button:hover{
+    background-color: rgb(14, 160, 218);
+}
+
+#cartItemsList button{
+    padding: 10px;
+    color: white;
+    border-radius: 8px;
+    background-color: red;
+    border: none;
+    cursor: pointer;
+}
+
+#cartItemsList button:hover{
+    background-color: rgb(216, 7, 7);
+}
+
+#CheckoutBtn{
+    margin-top: 10px;
+    padding: 10px;
+    color: white;
+    border-radius: 8px;
+    background-color: rgb(32, 182, 9);
+    border: none;
+    cursor: pointer;
+}
+
+#CheckoutBtn:hover{
+     background-color: rgb(25, 137, 8);
+}
+
+.hidden{
+    display: none;
+}
