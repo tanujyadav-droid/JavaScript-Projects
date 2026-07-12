@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weathe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <h2>Weather App</h2>
+        <div id="input_container">
+            <input type="text" id="City_input" placeholder="Enter your city">
+            <button id="Get_weather_button">Get Weather</button>
+        </div>
+
+        <div id="weather_info" class="hidden">
+            <img id="Weather_icon" src="" alt="Weather icon">
+            <div id="temperautre_div">
+                <p id="temperature"></p>
+                <div id="cityAndDescription">
+                    <p id="City_name"></p>
+                    <p id="description"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="Extra_info" class="hidden">
+            <div id="Feels_like" class="Extrainfostyle"></div>
+            <div id="Humidity" class="Extrainfostyle"></div>
+            <div id="Wind" class="Extrainfostyle"></div>
+        </div>
+
+        <p id="Error_message" class="hidden">Error fecting the weather, plese try something else</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
