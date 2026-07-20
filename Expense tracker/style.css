@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    background-color: #eef0f6;
+    color: #34335a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+
+
+h1, h2 {
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.05;
+    color: #34335a;
+}
+
+
+#formDive {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+#Expense_form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#Expense_name,
+#Expense_amount {
+    border: none;
+    outline: none;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 16px 24px;
+    font-size: 16px;
+    color: #34335a;
+    box-shadow: 0 4px 10px rgba(52, 51, 90, 0.08);
+    min-width: 200px;
+}
+
+#Expense_name::placeholder,
+#Expense_amount::placeholder {
+    color: #a3a3b8;
+}
+
+#Submit {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 16px 32px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #8f6fff, #5b4fe0);
+    box-shadow: 0 6px 14px rgba(91, 79, 224, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#Submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(91, 79, 224, 0.45);
+}
+
+#formDive pre {
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 700;
+    color: #34335a;
+    white-space: normal;
+    line-height: 1.4;
+}
+
+#Total_amount,
+#Total_no_of_expense {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+
+#expenseListDive {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.expenseCard {
+    background: linear-gradient(135deg, #8f6fff, #5b4fe0);
+    border-radius: 20px;
+    padding: 28px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #ffffff;
+    box-shadow: 0 10px 20px rgba(91, 79, 224, 0.25);
+    transition: transform 0.15s ease;
+}
+
+.expenseCard:hover {
+    transform: translateY(-4px);
+}
+
+.expenseCard p {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.expenseCard div {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.expenseCard span {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.expenseCard button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.15s ease;
+}
+
+.expenseCard button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+
+@media (max-width: 600px) {
+    h1, h2 {
+        font-size: 40px;
+    }
+
+    .container {
+        padding: 40px 20px;
+    }
+}
